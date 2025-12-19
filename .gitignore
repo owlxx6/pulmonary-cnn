@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Data (exclude large image files)
+data/covidx/**/*.png
+data/covidx/**/*.jpg
+data/covidx/**/*.jpeg
+data/covidx/all_images/
+
+# Model checkpoints (too large for git)
+outputs/checkpoints/*.pt
+outputs/checkpoints/*.pth
+
+# Reports (can be regenerated, but keeping structure)
+outputs/reports/*.png
+outputs/reports/*.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kaggle cache
+.cache/
+~/.cache/kagglehub/
+
+# Keep metadata CSVs (small files)
+!data/covidx/metadata_*.csv
+
+# Keep directory structure
+!data/covidx/train/
+!data/covidx/valid/
+!data/covidx/test/
+!outputs/checkpoints/
+!outputs/reports/
+

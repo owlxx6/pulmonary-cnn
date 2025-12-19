@@ -1,0 +1,7 @@
+classes:
+  - normal
+  - pneumonia_viral
+  - pneumonia_bacterial
+  - covid19
+
+

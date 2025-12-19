@@ -1,0 +1,33 @@
+dataset:
+  root: data/covidx
+  train_csv: data/covidx/metadata_train.csv
+  valid_csv: data/covidx/metadata_valid.csv
+  test_csv: data/covidx/metadata_test.csv
+  classes: configs/classes.yaml
+  img_size: 256
+  num_workers: 4
+  balance_sampler: true
+
+model:
+  name: efficientnet_b0
+  pretrained: true
+  dropout: 0.4
+
+train:
+  batch_size: 16
+  epochs: 40
+  lr: 0.0005
+  weight_decay: 0.0001
+  early_stop_patience: 8
+  mixed_precision: false
+  checkpoint_dir: outputs/checkpoints
+  log_every: 10
+
+eval:
+  batch_size: 32
+  report_dir: outputs/reports
+
+seed: 42
+device: cpu
+
+

@@ -1,0 +1,1704 @@
+filepath,label,split
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1821.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8839.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4971.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3987.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6380.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2858.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5138.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5886.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2643.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-561.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1558.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1216.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1028.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1772.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8030.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8742.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3171.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2508.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-616.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-170.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8019.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7882.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9844.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4384.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2118.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9071.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4541.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3004.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-776.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-986.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6801.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3990.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1611.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1177.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5311.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5463.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7923.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2126.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4543.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5932.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9846.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6552.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8219.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6220.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3358.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8966.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1956.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6963.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9305.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6744.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1765.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8032.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7301.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-615.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9476.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4146.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8556.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1360.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5462.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8152.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7507.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1176.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6625.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4793.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6184.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1172.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7503.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5466.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3598.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2094.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6580.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-413.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1210.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6231.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9664.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3836.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1953.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5512.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3639.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1775.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1007.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2268.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9498.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7884.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8209.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4341.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5711.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8221.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7674.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2903.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2650.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4547.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2644.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7714.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-214.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6378.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4584.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7099.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9936.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9261.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6191.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3941.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2487.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7514.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7272.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-982.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7716.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-558.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9075.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2915.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-376.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2054.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3821.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-174.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2242.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-10128.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4626.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6757.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8008.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4197.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8578.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-411.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-377.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7844.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8168.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4034.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2479.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7273.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4961.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1842.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6687.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9577.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6644.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8127.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7566.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2191.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-71.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8319.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6446.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8325.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7770.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1301.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7764.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2967.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-338.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1249.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8279.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5775.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-462.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3476.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6081.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8709.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2218.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5577.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1710.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5576.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-10167.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2557.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5238.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1089.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5006.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-305.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8536.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1274.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4324.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9953.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2806.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6490.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1664.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2345.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4046.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1880.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6690.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6135.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9825.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6525.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8520.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5004.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-844.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8087.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5206.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1713.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2568.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1707.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6040.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9367.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1277.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9159.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2030.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8284.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7821.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5950.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-514.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9011.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2811.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5830.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1101.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3702.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-10000.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-706.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6130.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7010.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5149.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7038.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8531.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-869.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8900.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-666.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9405.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4135.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2223.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9362.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4646.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5570.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9438.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6535.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9606.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9148.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6333.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2196.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9955.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-10029.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6643.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8646.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2419.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6866.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5406.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9957.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7991.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4254.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2786.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5770.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3301.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5002.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4334.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6906.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8917.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6735.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-857.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2591.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8094.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2778.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-300.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2793.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9822.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6318.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5611.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2618.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9759.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2195.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4057.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3738.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4731.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3710.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2383.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1846.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3912.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6665.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1650.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-721.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3292.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9026.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6301.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-480.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2952.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5783.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8258.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6275.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-331.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5595.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8728.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4112.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-127.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5556.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-132.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-640.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3126.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1719.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2576.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2204.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7156.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2984.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2012.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-250.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2600.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4265.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6499.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8891.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1679.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1862.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4930.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1647.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7961.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3252.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5970.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5031.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2038.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8924.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5582.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3859.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7418.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-125.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5232.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7431.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8058.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9346.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2993.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5018.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4306.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2788.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3509.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5193.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9226.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2415.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9232.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5391.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1861.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1871.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1865.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8114.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6893.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2834.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7964.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5154.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7743.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5626.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7151.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5752.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7623.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1905.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6059.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7409.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9430.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2565.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6070.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3646.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1092.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7385.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6272.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2982.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1253.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2996.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5948.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3487.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7018.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1469.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7030.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7965.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5814.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1496.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-281.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3040.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8854.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5369.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-718.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7967.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1331.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9751.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6258.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8507.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7634.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9157.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2599.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1709.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4665.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6715.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3889.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6265.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1536.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9181.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7806.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3527.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3533.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8466.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7972.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9977.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2836.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2407.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5426.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5340.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3094.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6835.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3959.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6612.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3018.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-568.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2676.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4207.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2110.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8429.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7732.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7849.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3346.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-434.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5290.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7487.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6955.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9333.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4603.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-144.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7450.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3151.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8992.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-421.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3421.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3409.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3390.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7684.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5656.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-555.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5118.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3780.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1197.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-10092.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3782.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7296.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9244.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1142.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7719.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2113.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8358.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2073.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7679.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-437.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3351.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7309.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5278.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5250.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8775.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5537.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5245.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2502.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9325.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4167.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9480.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3378.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7056.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6348.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2890.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9735.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-595.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5696.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2310.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-797.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9527.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6210.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8765.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9446.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4604.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1783.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3369.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8599.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3382.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5081.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2881.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9095.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-590.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1807.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1185.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-10080.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3948.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4955.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8809.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1193.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3974.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3035.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-10069.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5478.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2698.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9915.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-545.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6415.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-5108.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6367.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7079.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2101.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2908.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-9652.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6944.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1781.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6950.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6993.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4606.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2504.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1757.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3829.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4411.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-2060.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-8565.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4439.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6366.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-7722.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-222.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1347.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-1390.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4983.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-3961.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-785.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-6831.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/normal/Normal-4798.png,normal,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-770.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-572.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-200.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1233.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-822.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1030.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-28.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1232.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-375.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-201.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-215.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-942.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1150.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-995.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-571.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-559.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1218.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-149.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1026.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-809.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-389.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-438.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-996.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-772.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1190.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-776.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-548.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-206.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1341.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-414.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-366.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-400.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-170.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-602.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-825.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1036.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-159.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-12.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1208.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-777.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1183.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-952.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-946.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-577.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-601.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-615.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-199.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-166.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-600.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1223.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-358.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-774.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-713.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1126.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-277.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-263.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1318.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-465.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1287.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-317.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1091.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-101.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-115.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-883.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-854.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-699.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-128.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-882.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-666.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1245.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-77.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-921.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-706.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-923.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-506.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-75.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1253.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1092.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1045.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-842.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1050.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-881.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-671.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-467.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-275.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-513.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1118.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-711.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-517.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1336.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-660.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-674.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-112.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-462.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1109.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-700.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-716.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-702.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1123.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-474.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1269.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1255.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-138.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1080.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-676.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-878.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-99.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-267.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1107.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-929.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-80.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-336.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-478.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-134.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1073.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1258.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-451.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1310.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-902.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-296.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-83.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-309.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-40.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-68.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-41.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-903.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1115.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1317.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-86.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-495.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-654.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-898.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-873.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-696.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-899.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-50.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-331.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-292.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1100.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1114.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-709.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-737.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-284.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1274.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-694.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-871.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-124.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-53.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1329.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-246.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-252.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-590.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-584.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-34.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1005.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-630.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1207.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-432.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-977.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-793.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1165.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-988.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-785.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-791.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-961.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-544.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-593.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-342.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-395.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-381.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-829.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-815.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-814.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-627.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-431.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-960.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-747.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-780.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-569.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-541.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-555.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-347.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-384.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-623.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-145.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-804.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-838.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-193.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-805.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-434.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-795.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-967.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-581.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-422.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-436.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-19.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1014.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-635.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1202.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-1216.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-351.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-231.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_viral/Viral Pneumonia-219.png,pneumonia_viral,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4656.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2596.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4326.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2743.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3267.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-505.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2151.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4050.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4736.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4722.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1869.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4905.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-909.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4092.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3919.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4910.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2352.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-510.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5603.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2781.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4455.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2018.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5763.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1263.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2540.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3662.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3676.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-128.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3884.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4641.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1513.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5749.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3264.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-274.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4047.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1842.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2806.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1328.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3265.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5166.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4442.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5984.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5006.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4697.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4136.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-885.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2209.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5994.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3498.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2976.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1304.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1462.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5823.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4056.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1112.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1674.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5407.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-728.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1107.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5349.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3738.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2432.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5611.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1311.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-502.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-270.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-516.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-304.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4862.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-847.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3857.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1932.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2220.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3880.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-11.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3672.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1924.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2593.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3855.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3699.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1918.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-448.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3316.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5798.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2785.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3262.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4519.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5820.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2424.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4041.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2356.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3706.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5363.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2380.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2343.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-529.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1474.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2141.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3465.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4478.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1500.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2753.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5570.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2545.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1765.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-77.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3172.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3600.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5517.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-638.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4379.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-214.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-758.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2330.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-943.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-957.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3947.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4998.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1638.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4032.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5462.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5847.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-215.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5660.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1374.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1412.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5674.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5099.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5714.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2709.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4378.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3371.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-89.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4152.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2251.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-76.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5272.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3159.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4187.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-808.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3415.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2723.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-405.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3429.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5058.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5919.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-388.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1410.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3549.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2125.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5689.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2455.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4971.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2496.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3789.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2454.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3776.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2681.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1559.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-362.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3414.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1217.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4186.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2285.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4804.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4810.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1968.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2252.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-61.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-602.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5539.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1011.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3821.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4814.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1978.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2054.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4425.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5713.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2083.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2929.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5908.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2901.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-574.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-548.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2685.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5854.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3772.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3014.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2478.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3968.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5464.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2445.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2337.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2684.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3559.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-575.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-213.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2900.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1574.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-64.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1986.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4626.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-173.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2255.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1748.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1774.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4432.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5062.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2719.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1576.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5710.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4234.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5670.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-985.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3956.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-946.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2491.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-774.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-760.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4751.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5117.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1359.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5936.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2095.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2042.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4619.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-614.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1036.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5278.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1787.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4827.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3190.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3386.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2885.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3225.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4238.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1368.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5668.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4589.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5867.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5330.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2305.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3769.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3782.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1195.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1817.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-793.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1816.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-963.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5319.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2310.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2304.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1396.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2648.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1341.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5655.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1590.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-432.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3350.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3807.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-94.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2264.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5251.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1751.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4617.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2266.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-69.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-82.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1948.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4824.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-96.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4818.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3346.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3391.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2138.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5657.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2676.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4561.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2879.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5455.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3024.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2460.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1169.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-975.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-949.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1197.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-974.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1168.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4776.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2313.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2449.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3582.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2677.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3227.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1430.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1342.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3233.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5905.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3353.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1222.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-97.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4825.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1791.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-40.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-810.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2075.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1226.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5915.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4389.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4216.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4558.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5685.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3592.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3586.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2471.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4766.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4996.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3960.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1193.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4767.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2699.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5874.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5860.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-232.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5096.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4405.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4411.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5069.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4820.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-811.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1958.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3168.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4161.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-79.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1755.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3624.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5282.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-813.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4822.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2076.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-436.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4375.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3426.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3340.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3397.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2937.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3546.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5876.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3591.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5686.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3778.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5309.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5453.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5490.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5484.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5485.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1807.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3962.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1620.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-580.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5678.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3209.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2103.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5917.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1224.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4412.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4406.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2711.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4360.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-351.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-812.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-635.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4111.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4850.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4878.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1531.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3326.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5794.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4529.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3246.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2158.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1445.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3252.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2616.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3508.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3291.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4065.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1690.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5384.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3904.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1875.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3051.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5178.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-257.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5144.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3521.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1295.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1281.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2788.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2777.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5742.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-874.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4845.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2207.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4110.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4662.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4892.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4138.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1042.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4674.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4660.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3696.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1268.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-321.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2761.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5146.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1334.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3245.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-255.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4516.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3292.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3709.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2417.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1678.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2371.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4714.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1687.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1877.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-730.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2358.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2199.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-240.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4517.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-526.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5972.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1296.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2990.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1902.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3867.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-877.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4852.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4649.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3678.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-654.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3122.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3446.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4329.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3485.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-250.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4261.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4275.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3532.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3283.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2406.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5427.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1641.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1127.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4076.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3719.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2375.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5195.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2836.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3527.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-537.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5618.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3447.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5988.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-866.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3889.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5234.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-641.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4672.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4128.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2983.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5975.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5785.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2607.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3519.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3525.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5183.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1656.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1124.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3928.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1681.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-905.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5394.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5425.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-736.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4713.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5814.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1327.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-5141.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4511.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1469.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-1247.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-2558.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-3652.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4115.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-19.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/pneumonia_bacterial/Lung_Opacity-4667.png,pneumonia_bacterial,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1613.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3038.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2326.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2118.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1411.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3574.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2642.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3548.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3414.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2093.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1001.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-814.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-633.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1799.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3171.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2051.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1558.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1570.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2694.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-23.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-550.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1438.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3561.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1821.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2496.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3039.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-791.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1162.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1604.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-793.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2319.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1176.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2443.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-744.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3211.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2669.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2899.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-546.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2872.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-552.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2696.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3588.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3403.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1214.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3371.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2047.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2912.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3173.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2523.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-817.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-156.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3199.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-802.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-369.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-433.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2907.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2052.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3370.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3364.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3402.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-209.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2867.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-221.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2126.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2132.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3562.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-590.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2495.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-989.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2324.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-962.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3006.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1605.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-966.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1167.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1615.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3572.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3214.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-557.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2724.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3406.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1577.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-379.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-351.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-345.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1991.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-806.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3189.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-621.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-634.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3177.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-350.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2080.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2731.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2876.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-224.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-25.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3201.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3567.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1370.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2123.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2651.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-998.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-768.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1827.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1172.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-783.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2309.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1628.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1164.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2109.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-568.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2848.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3377.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3388.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1992.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2243.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1004.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-193.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2518.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1011.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-186.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2256.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-435.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3438.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2732.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-541.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-233.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-32.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2691.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-569.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3216.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1367.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3558.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1818.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1824.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1830.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-780.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2336.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3067.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1658.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-724.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2386.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1843.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-283.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3517.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-254.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2812.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-240.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2190.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3477.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-485.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3463.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2972.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-308.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2782.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1076.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1710.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2231.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2557.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2225.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-136.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-888.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2580.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1089.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2026.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2740.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1513.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3462.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3476.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3310.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-484.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1507.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1498.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-54.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-68.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-527.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2807.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3502.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2436.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-916.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1671.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2378.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3066.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2420.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1854.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1303.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-81.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1277.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3306.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2756.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2971.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-690.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3138.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-108.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-646.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1706.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-478.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2780.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1289.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-336.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1538.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2623.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2421.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2353.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3071.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2343.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3061.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2394.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-722.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2169.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-285.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2790.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2960.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-440.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1070.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-681.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-642.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1919.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-125.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1930.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-858.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2975.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-327.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-333.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-496.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3302.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2197.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2829.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1313.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3262.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1307.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1850.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-912.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-735.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1311.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-292.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-44.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2181.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-251.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-523.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3472.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2778.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-866.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-872.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2546.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2590.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1099.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2209.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1728.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2221.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2547.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2553.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2235.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3301.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1502.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3329.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2816.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1462.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-86.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1674.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2427.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1692.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1686.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3250.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2172.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2614.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3287.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-60.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3456.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1527.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3495.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1282.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-842.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-665.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-895.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-670.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-664.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2211.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3133.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2013.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1485.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-49.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3292.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-274.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1308.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-710.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1652.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2401.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1849.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2159.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3247.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2603.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-289.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-510.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3455.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3496.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-841.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-667.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2574.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-840.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-854.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1041.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3124.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1280.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2010.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2776.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1525.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1257.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3440.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2986.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2819.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-277.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1486.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1479.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2170.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1451.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3093.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2400.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2372.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2414.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3044.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1647.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2428.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1119.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-930.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-918.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3083.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-298.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2612.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3518.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3530.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-66.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-273.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1535.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1247.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2202.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1079.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3134.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1086.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1093.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-676.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-886.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2571.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1078.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3492.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1534.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2983.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2015.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2001.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2834.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2149.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1468.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-716.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1871.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-931.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2363.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1668.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1456.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2639.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1495.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2003.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2981.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-338.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-476.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1734.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1052.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1907.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-648.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-112.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-661.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1912.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1906.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1053.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2566.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-305.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3491.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1523.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2002.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3297.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-259.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1443.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1696.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1866.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3042.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1669.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-799.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1829.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2887.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-216.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2850.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1550.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2071.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2065.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2924.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-438.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3179.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3192.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1949.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2514.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1035.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-405.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2931.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3408.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1551.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2689.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1357.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-798.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-940.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3018.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3030.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-968.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3032.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2476.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2304.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1355.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2112.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1369.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-567.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3436.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3350.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2700.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1989.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3146.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3152.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-188.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1792.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-639.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3190.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1793.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3609.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1750.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3392.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2098.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2729.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-228.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-214.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-566.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3594.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2885.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1817.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-980.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1156.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-760.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3235.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3221.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2881.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1350.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-11.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3590.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1595.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3143.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-167.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-615.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1033.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2274.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2260.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-403.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2089.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1594.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1219.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3591.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2857.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3234.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2664.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-775.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-761.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2316.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3020.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3034.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2666.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2100.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-549.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-575.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3430.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1227.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2935.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2921.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1025.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-616.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1959.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1018.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1226.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3357.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1568.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2075.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1385.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3586.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-13.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2868.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-548.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3545.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2115.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1408.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1187.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-3035.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-2471.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-1178.png,covid19,test
+/Users/administrateur/Documents/pulmonary-cnn/data/covidx/test/covid19/COVID-951.png,covid19,test
