@@ -45,6 +45,12 @@ Thumbs.db
 .cache/
 ~/.cache/kagglehub/
 
+# Flask/Web app
+uploads/
+static/results/
+app.log
+*.log
+
 # Keep metadata CSVs (small files)
 !data/covidx/metadata_*.csv
 
